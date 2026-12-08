@@ -1,7 +1,7 @@
 # Stuart Robinson
 
-I'm building Lilo, the agent system we run today, rebuilt from the ground up to scale.
+I'm building Lilo at [Little Organs](https://littleorgans.com).
 
-It's designed to manage fleets of thousands of agents: just in time context, and evaluating their output.
+Lilo is the agent system we run today, now being rebuilt for enterprise to manage fleets of thousands of agents.
 
-Lilo is made by [Little Organs](https://littleorgans.com).
+Our focus is trust and safety, accuracy, reliability and traceability. While we build Lilo, Lilo Space will be our first proof of concept.
